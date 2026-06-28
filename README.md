@@ -18,7 +18,7 @@ A Python CLI tool that automatically sorts any messy folder into clean, categori
 
 ---
 
-## Demo
+## Example Outcome
 
 ```
 Before:
