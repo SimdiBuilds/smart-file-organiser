@@ -1,0 +1,24 @@
+{
+  "Comment": "Add or override extension → folder mappings here.",
+  "Comment2": "Extension must include the dot and be lowercase.",
+
+  ".sketch": "Design",
+  ".fig":    "Design",
+  ".xd":     "Design",
+  ".ai":     "Design",
+  ".psd":    "Design",
+
+  ".md":     "Notes",
+  ".mdx":    "Notes",
+  ".obsidian": "Notes",
+
+  ".sql":    "Databases",
+  ".db":     "Databases",
+  ".sqlite": "Databases",
+
+  ".log":    "Logs",
+  ".env":    "Config",
+  ".yaml":   "Config",
+  ".toml":   "Config",
+  ".ini":    "Config"
+}
